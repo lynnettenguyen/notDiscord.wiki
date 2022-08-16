@@ -72,5 +72,22 @@
    - I will be able to permanently delete the channel.
     - So I can remove channels I no longer need.
 
+# Live Chat
 
+## Create a Message
+- As a user, I want to be able to send a new chat message.
+ - When I type into the message input:
+  - I will be able to send my newly created message.
+   - So I can communicate with other users.
 
+## Edit a Message
+- As a user, I want to be able to edit any messages I have sent.
+ - When I click on "edit message":
+  - I will be able to edit my message.
+   - So I can fix any typos in my message.
+
+## Delete a Message
+- As a user, I want to be able to delete any messages I have sent.
+ - When I click on "delete message":
+  - I will be able to delete my message.
+   - So I can take back what I said.
