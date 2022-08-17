@@ -11,4 +11,6 @@
   - Edit message
   - Delete message
 * Direct Messaging between Friends
-  - Same as live chat
+  - Post message
+  - Edit message
+  - Delete message
