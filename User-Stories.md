@@ -73,7 +73,7 @@
     - I would like to be able to permanently delete the channel.
       - So I can remove channels I no longer need.
 
-# Live Chat
+# Live Chat / Direct Messaging
 
 ## Create a Message
 - As a user, I want to be able to send a new chat message within the server or through direct messaging.
