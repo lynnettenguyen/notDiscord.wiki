@@ -3,7 +3,7 @@
   - Edit servers' properties
   - Delete servers 
 * Server Channels
-  - Create channels within servers
+  - Create new channels within servers (name, channel topic)
   - Edit channels 
   - Delete channels
 * Live Chat within Servers and Server Channels
