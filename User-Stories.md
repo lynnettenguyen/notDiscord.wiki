@@ -76,19 +76,19 @@
 # Live Chat
 
 ## Create a Message
-- As a user, I want to be able to send a new chat message.
+- As a user, I want to be able to send a new chat message within the server or through direct messaging.
   - When I type into the message input:
     - I would like to be able to send my newly created message.
       - So I can communicate with other member in my server or through direct messages with my friends
 
 ## Edit a Message
-- As a user, I want to be able to edit any messages I have sent.
+- As a user, I want to be able to edit any messages I have sent within the server or through direct messaging.
    - When I click on "edit message":
      - I would like to be able to edit my message.
        - So I can fix any typos in my message.
 
 ## Delete a Message
-- As a user, I want to be able to delete any messages I have sent.
+- As a user, I want to be able to delete any messages I have sent within the server or through direct messaging.
    - When I click on "delete message":
      - I would like to be able to delete my message.
        - So I can remove any messages I did not want to send.
