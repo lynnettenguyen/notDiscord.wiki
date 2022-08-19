@@ -35,6 +35,12 @@
 
 # Servers 
 
+## View Server
+- As a user, I want to be able to view my servers
+  - When I log in:
+    - I would like to be able to see all my servers.
+      - So I can access my servers to send messages.
+
 ## Create a Server
 - As a user, I want to be able to create a new server
   - When I click on "Add a Server":
@@ -56,6 +62,12 @@
 
 
 # Server Channels
+
+## View Server Channels
+- As a user, I want to be able to view my server channels
+  - When I click on each of my servers:
+    - I would like to be able to see all my channels within those servers.
+      - So I can access my channels to send messages.
 
 ## Create a Server Channel
 - As the owner of a server, I want to be able to create new server channels
@@ -79,6 +91,12 @@
       - So I can remove channels I no longer need.
 
 # Live Chat / Direct Messaging
+
+## View Messages
+- As a user, I want to be able to see all messages I have sent.
+  - When I view my servers/server channels or direct messaging:
+    - I would like to be able to view all messages sent
+      - So I can view all messages in my server/server channels/direct messaging.
 
 ## Create a Message
 - As a user, I want to be able to send a new chat message within the server or through direct messaging.
