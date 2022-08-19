@@ -5,8 +5,8 @@
   - Can delete account 
   - Can create, view, edit, and delete servers they own
   - Can create, view, edit, and delete server channels they own
-  - Can create, view, edit, and delete live chat messages
-  = Can create, view, edit, and delete direct messages
+  - Can create, view, edit, and delete live chat messages in servers and server channels
+  - Can create, view, edit, and delete direct messages
 * Servers
   - View Servers
   - Create a new server (name, image)
