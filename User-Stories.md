@@ -27,6 +27,11 @@
     - I would like the website to log me out of my account and redirect me to the log-in page or homepage.
       - So I can easily log out and keep my information secure.
 
+## Demo User
+- As a user without an account, I want to be able to quickly log-in as a demo user
+ - When I click on "Demo User":
+  - I would like to be logged into the website with a demo username and password.
+    - So I can access the site's functionalities without creating an account.
 
 # Servers 
 
