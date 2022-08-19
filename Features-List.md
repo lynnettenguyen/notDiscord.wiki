@@ -1,12 +1,12 @@
 * Users
-  - Can create new account
-  - Can log-in to account
-  - Can update account information
-  - Can delete account 
-  - Can create, view, edit, and delete servers they own
-  - Can create, view, edit, and delete server channels they own
-  - Can create, view, edit, and delete live chat messages in servers and server channels
-  - Can create, view, edit, and delete direct messages
+  - Create new account
+  - Log-in to and log-out of account
+  - Update account information
+  - Delete account 
+  - Create, view, edit, and delete servers they own
+  - Create, view, edit, and delete server channels they own
+  - Create, view, edit, and delete live chat messages in servers and server channels
+  - Create, view, edit, and delete direct messages
 * Servers
   - View Servers
   - Create a new server (name, image)
@@ -22,7 +22,7 @@
   - Post messages
   - Edit messages
   - Delete messages
-* Direct Messaging between Friends
+* Direct Messaging between Users
   - View messages
   - Post messages
   - Edit messages
