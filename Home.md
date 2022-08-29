@@ -24,3 +24,40 @@ notDiscord is a full-stack clone of [Discord](https://discord.com/). Users can s
 
 ### Hosting
 ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
+
+## Steps to clone locally:
+1. Clone this repository:
+```bash
+git clone https://github.com/lynnettenguyen/notDiscord.git
+```
+
+2. Install backend dependencies:
+
+```bash
+pipenv install -r requirements.txt
+```
+
+3. Create a `.env` file based on the example with proper settings for development environment:
+```
+SECRET_KEY=INSERT_SECRET_KEY_HERE
+DATABASE_URL=sqlite:///dev.db
+```
+
+4. Start pipenv, migrate database, seed database, and run Flask app:
+
+```bash
+pipenv shell
+flask db upgrade
+flask seed all
+flask run
+```
+
+5. Install frontend dependencies: 
+
+```bash
+cd react-app/
+npm install
+npm start
+```
+
+6. Navigate to [localhost:3000](http://localhost:3000)
